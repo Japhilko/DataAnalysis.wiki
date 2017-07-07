@@ -1,0 +1,1 @@
+- [flexdashboard: Easy interactive dashboards for R](https://www.r-bloggers.com/flexdashboard-easy-interactive-dashboards-for-r/)
