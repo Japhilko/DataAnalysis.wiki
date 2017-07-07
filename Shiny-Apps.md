@@ -1,0 +1,1 @@
+- [Deploying R shiny app as a standalone application](https://stackoverflow.com/questions/33513544/deploying-r-shiny-app-as-a-standalone-application)
