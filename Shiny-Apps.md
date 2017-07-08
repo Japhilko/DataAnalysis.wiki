@@ -10,3 +10,7 @@
 
 - [Shiny as executable](https://stackoverflow.com/questions/15884975/possible-to-run-rshiny-app-without-opening-an-r-environment)
 
+- [Deploying Desktop Apps with R](https://www.r-bloggers.com/deploying-desktop-apps-with-r/)
+
+- [Sharing apps to run locally](https://shiny.rstudio.com/articles/deployment-local.html)
+- [Run Shiny without R](https://stackoverflow.com/questions/15884975/possible-to-run-rshiny-app-without-opening-an-r-environment)
